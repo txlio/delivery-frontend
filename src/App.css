@@ -1,0 +1,442 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e4e4e7;
+  color: #18181b;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #f4f4f5;
+  min-height: 100vh;
+  padding-bottom: 300px;
+}
+
+.topo {
+  background: #ff3b30;
+  color: white;
+  padding: 18px 16px;
+  text-align: center;
+  border-bottom-left-radius: 22px;
+  border-bottom-right-radius: 22px;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.topo p {
+  margin: 6px 0 0;
+  opacity: 0.9;
+}
+
+.conteudo {
+  padding: 16px;
+}
+
+.conteudo h2 {
+  margin: 0 0 14px;
+}
+
+.lista-produtos {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.card-produto {
+  background: white;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.card-produto h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.card-produto p {
+  margin: 0 0 10px;
+  color: #52525b;
+  font-size: 14px;
+}
+
+.card-produto strong {
+  color: #ff3b30;
+  font-size: 17px;
+}
+
+.card-produto button {
+  width: 100%;
+  margin-top: 12px;
+  background: #ff3b30;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 14px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.carrinho {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  right: auto;
+  bottom: 0;
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  padding: 16px;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.18);
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 5;
+}
+
+.carrinho h2 {
+  margin: 0 0 10px;
+}
+
+.vazio {
+  color: #71717a;
+}
+
+.item-carrinho {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #e4e4e7;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.item-carrinho p {
+  margin: 4px 0 0;
+  color: #71717a;
+}
+
+.item-carrinho button {
+  background: transparent;
+  border: none;
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.controle-qtd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.controle-qtd button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 10px;
+  background: #e4e4e7;
+  color: #18181b;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.total {
+  margin-top: 12px;
+}
+
+.total p {
+  margin: 0;
+  color: #52525b;
+  font-size: 14px;
+}
+
+.total h3 {
+  margin: 6px 0 12px;
+}
+
+.botao-finalizar {
+  width: 100%;
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.modal-fundo {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal {
+  background: white;
+  width: 100%;
+  max-width: 480px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 20px;
+  border-radius: 24px 24px 0 0;
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.modal h3 {
+  margin-top: 18px;
+}
+
+.opcao-adicional {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f4f4f5;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.opcao-adicional input {
+  width: 18px;
+  height: 18px;
+}
+
+.botao-cancelar {
+  width: 100%;
+  background: #e4e4e7;
+  color: #18181b;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.texto-pequeno {
+  font-size: 12px;
+  color: #71717a;
+  margin: 4px 0;
+}
+
+.home {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ff3b30, #f97316);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.home-card {
+  background: white;
+  width: 100%;
+  border-radius: 28px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.home-logo {
+  font-size: 58px;
+  margin-bottom: 8px;
+}
+
+.home-card h1 {
+  margin: 0;
+  font-size: 26px;
+  color: #18181b;
+}
+
+.home-card p {
+  color: #52525b;
+  margin: 12px 0 24px;
+  line-height: 1.4;
+}
+
+.home-btn {
+  width: 100%;
+  border: none;
+  padding: 15px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.home-btn.cliente {
+  background: #ff3b30;
+  color: white;
+}
+
+.home-btn.admin {
+  background: #f4f4f5;
+  color: #18181b;
+}
+
+.topo-badge {
+  background: rgba(255, 255, 255, 0.2);
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+textarea {
+  resize: none;
+  outline: none;
+}
+
+textarea {
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 8px;
+  font-size: 13px;
+  resize: none;
+  outline: none;
+}
+
+.frete-box {
+  margin-top: 14px;
+  padding: 12px;
+  background: #f4f4f5;
+  border-radius: 14px;
+}
+
+.frete-box h3 {
+  margin: 0 0 8px;
+}
+
+.frete-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.frete-box input[type="number"] {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+.checkout-box {
+  margin-top: 18px;
+  background: #f4f4f5;
+  padding: 16px;
+  border-radius: 18px;
+}
+
+.checkout-box h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.checkout-box input,
+.checkout-box textarea,
+.checkout-box select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 10px;
+  border: 1px solid #d4d4d8;
+  border-radius: 12px;
+  font-size: 15px;
+  background: white;
+}
+
+.checkout-box textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+.sucesso-pedido {
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.sucesso-icone {
+  font-size: 64px;
+  margin-bottom: 12px;
+}
+
+.sucesso-pedido h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.sucesso-pedido p {
+  color: #52525b;
+  line-height: 1.4;
+}
+
+.sucesso-card {
+  background: white;
+  border-radius: 20px;
+  padding: 18px;
+  margin: 22px 0;
+  text-align: left;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.sucesso-card p {
+  margin: 8px 0;
+}
+
+.pedido-acompanhamento {
+  padding: 16px;
+}
+
+.pedido-acompanhamento h2 {
+  color: #18181b;
+  margin-bottom: 12px;
+}
+
+.pedido-status-card {
+  background: white;
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.pedido-status-card p {
+  margin: 8px 0;
+  color: #18181b;
+  font-size: 14px;
+}
+
+.pedido-status-card strong {
+  color: #000;
+}
+
+.pedido-status-card span {
+  color: #16a34a;
+  font-weight: bold;
+}
+
